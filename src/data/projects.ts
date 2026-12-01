@@ -2,6 +2,45 @@ import type { Project } from '@/types';
 
 export const projects: Project[] = [
  {
+  "id": 14,
+  "slug": "dompet",
+  "title": "Dompet — Personal Finance",
+  "category": "software",
+  "categoryLabel": "Software Development",
+  "theme": "Local-First Personal Finance",
+  "cardType": 3,
+  "background": "#10367D",
+  "summary": "Aplikasi web pengelolaan keuangan pribadi untuk mencatat transaksi, mengelola beberapa rekening, merencanakan alokasi bulanan, dan melihat laporan. Mendukung penyimpanan lokal serta opsi masuk dengan Google.",
+  "role": "Perancangan produk, desain antarmuka, pengembangan aplikasi, dan pengujian",
+  "technologies": [
+   "React",
+   "TypeScript",
+   "Vite",
+   "IndexedDB",
+   "Firebase Authentication",
+   "Cloud Firestore",
+   "PWA",
+   "Vercel"
+  ],
+  "links": [
+   {
+    "label": "Live Demo",
+    "href": "https://dompet-personal-finance.vercel.app/"
+   },
+   {
+    "label": "GitHub Repository",
+    "href": "https://github.com/imamwijaya/dompet-personal-finance"
+   }
+  ],
+  "artwork": {
+   "src": "/projects/dompet/dashboard-concept.svg",
+   "width": 1440,
+   "height": 960,
+   "alt": "Konsep visual dashboard desktop Dompet dengan tema emerald glass; bukan tangkapan layar produksi."
+  },
+  "decorations": []
+ },
+ {
   "id": 1,
   "slug": "marketwatch-id-lite",
   "title": "MarketWatch-ID Lite",

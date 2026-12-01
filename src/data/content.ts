@@ -14,9 +14,9 @@ export const categories = [
   { key: 'creative', label: 'Creative Portfolio' },
 ] as const;
 export const skills = [
-  { title: 'Software Development', items: ['React', 'Next.js', 'TypeScript', 'Flutter', 'Dart'] },
-  { title: 'Data Analytics', items: ['Python', 'Data visualization'] },
-  { title: 'AI & Machine Learning', items: ['Machine learning', 'Deep learning', 'Computer vision'] },
+  { title: 'Software Development', items: ['React', 'Next.js', 'TypeScript', 'Vite', 'Flutter', 'Dart', 'IndexedDB', 'Firebase Authentication', 'Cloud Firestore', 'Vercel'] },
+  { title: 'Data Analytics', items: ['Python', 'Data preprocessing', 'Data analysis', 'Data visualization', 'Time-series analysis'] },
+  { title: 'AI & Machine Learning', items: ['Machine learning', 'Deep learning', 'Computer vision', 'CNN-LSTM', 'TCN', 'FinBERT', 'Model evaluation'] },
   { title: 'Creative Production', items: ['Adobe Premiere Pro', 'Adobe Photoshop', 'Canva'] },
   { title: 'Productivity & Design Tools', items: ['Microsoft Office'] },
 ];

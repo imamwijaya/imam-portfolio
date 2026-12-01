@@ -22,7 +22,7 @@ A personal portfolio showcasing selected software projects, machine learning res
 
 I'm **Imam Wijayanto**, an Informatics graduate currently pursuing a Master's degree in Informatics at Telkom University. My interests span frontend engineering, data analytics, artificial intelligence, and visual production.
 
-This website brings together **13 projects across three disciplines**:
+This website brings together **14 projects across three disciplines**:
 
 - **Software Development & Data Analytics** — web/mobile interfaces and data visualization.
 - **AI & Machine Learning** — computer vision and financial time-series research.
@@ -44,6 +44,7 @@ Click a project name to open its case page on the live website. Repository links
 
 | Project | Focus | Source code |
 | --- | --- | --- |
+| [Dompet — Personal Finance](https://imam-portfolio-7qd6.vercel.app/projects/dompet) | Local-first personal finance web application | [Live demo](https://dompet-personal-finance.vercel.app/) · [GitHub](https://github.com/imamwijaya/dompet-personal-finance) |
 | [MarketWatch-ID Lite](https://imam-portfolio-7qd6.vercel.app/projects/marketwatch-id-lite) | Financial-market monitoring dashboard | — |
 | [Pollusafe-App](https://imam-portfolio-7qd6.vercel.app/projects/pollusafe-app) | Air-quality monitoring mobile application; **frontend contribution** | [GitHub](https://github.com/ditorizkyka/Pollusafe-App) |
 | [Wave Education](https://imam-portfolio-7qd6.vercel.app/projects/wave-education) | Interactive programming education; **frontend contribution** | [GitHub](https://github.com/ditorizkyka/Wave-Education) |

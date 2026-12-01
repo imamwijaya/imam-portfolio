@@ -2,6 +2,11 @@
 export type ProjectDetails = { context: string; contribution?: string; notes?: string };
 
 export const projectDetails: Record<string, ProjectDetails> = {
+  'dompet': {
+    context: 'Dompet dirancang untuk pengelolaan keuangan pribadi dengan pemisahan yang jelas antara pemasukan, pengeluaran, transfer antar-rekening, dan rencana alokasi bulanan.',
+    contribution: 'Merancang antarmuka dan alur produk, mengembangkan fitur multi-rekening, pencatatan transaksi, laporan, penyimpanan IndexedDB, backup JSON, ekspor CSV, serta opsi autentikasi dan penyimpanan cloud berbasis Firebase.',
+    notes: 'Dokumentasi proyek mencatat 9/9 uji domain dan 18/18 uji Security Rules lulus pada 23 November 2026. Verifikasi end-to-end login dan sinkronisasi lintas perangkat di produksi masih tertunda. Ilustrasi yang ditampilkan merupakan konsep UI, bukan tangkapan layar produksi.',
+  },
   'pollusafe-app': {
     context: 'Pollusafe membantu pengguna memantau indeks kualitas udara dan informasi lingkungan melalui aplikasi mobile.',
     contribution: 'Kontribusiku berfokus pada pengembangan frontend aplikasi. Pekerjaan tim di luar frontend tidak diklaim sebagai kontribusi pribadiku.',

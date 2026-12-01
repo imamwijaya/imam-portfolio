@@ -73,7 +73,7 @@ export default function Home() {
 
         <section id="contact" aria-labelledby="contact-title" className="mx-auto max-w-4xl px-5 py-24 text-center md:px-10">
           <h2 id="contact-title" className="font-head text-3xl font-black uppercase leading-tight md:text-6xl">Let&rsquo;s Create Something <span className="text-accent">Meaningful.</span></h2>
-          <p className="mt-4 text-white/80">Terbuka untuk kolaborasi dan proyek baru. Hubungi aku langsung lewat WhatsApp.</p>
+          <p className="mt-4 text-white/80">Terbuka untuk kesempatan karier, magang, kolaborasi, dan proyek baru. Mari berdiskusi melalui kontak di bawah.</p>
           <div className="mt-8 flex flex-wrap items-center justify-center gap-3">
             <a href={whatsappUrl} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 rounded-full bg-accent px-7 py-3 text-sm font-bold text-primary transition hover:bg-white">Chat via WhatsApp <ArrowUpRight size={16} /></a>
             {extra.map((l) => (<a key={l.label} href={l.href} className={btn} {...(l.href.startsWith('http') ? { target: '_blank', rel: 'noopener noreferrer' } : {})}>{l.label}</a>))}

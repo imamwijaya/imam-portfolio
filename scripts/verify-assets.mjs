@@ -18,7 +18,7 @@ const start = assignment < 0 ? -1 : assignment + 2;
 const end = text.lastIndexOf(']');
 assert.ok(start > -1 && end > start, 'Cannot read project list');
 const projects = JSON.parse(text.slice(start, end + 1));
-assert.equal(projects.length, 14, 'Expected 14 projects');
+assert.equal(projects.length, 15, 'Expected 15 projects');
 assert.equal(new Set(projects.map((p) => p.slug)).size, projects.length, 'Duplicate project slugs');
 for (const p of projects) {
   assert.ok(existsSync(join(root, 'public', p.artwork.src.slice(1))), `Missing artwork: ${p.slug}`);
@@ -27,6 +27,9 @@ for (const p of projects) {
   }
   for (const link of p.links) assert.ok(/^https:\/\//.test(link.href), `Non-HTTPS project link: ${p.slug}`);
 }
+const cv = join(root, 'public/imam-wijayanto-cv.pdf');
+assert.ok(existsSync(cv), 'Missing public CV');
+assert.equal(readFileSync(cv).toString('ascii', 0, 5), '%PDF-', 'Invalid CV PDF header');
 const portrait = join(root, 'public/about/imam-portrait.webp');
 assert.ok(existsSync(portrait), 'Missing About Me portrait');
 assert.equal(readFileSync(portrait).toString('ascii', 0, 4), 'RIFF', 'Invalid WebP file header');

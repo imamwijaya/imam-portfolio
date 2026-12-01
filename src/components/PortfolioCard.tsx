@@ -34,7 +34,7 @@ export default function PortfolioCard({ project: p, priority = false, className,
           dangerouslySetInnerHTML={{ __html: decorationSvgs[d.src] ?? '' }} />
       ))}
       <Image src={p.artwork.src} alt={p.artwork.alt} width={p.artwork.width} height={p.artwork.height} sizes={sizes[p.cardType]} priority={priority}
-        className={`pointer-events-none absolute inset-0 z-[2] h-full w-full object-contain ${p.slug === 'dompet' ? 'pb-[18%] pt-3 px-3' : ''}`} draggable={false} />
+        className={`pointer-events-none absolute inset-0 z-[2] h-full w-full object-contain ${p.slug === 'dompet' ? 'pb-[22%] pt-3 px-3' : ''}`} draggable={false} />
       {!hideCaption && (
       <div className={`absolute bottom-0 left-0 z-[6] p-[7%] pt-0 ${p.cardType === 3 ? 'right-[45%]' : 'right-0'}`}>
         <h3 className="font-display text-lg font-bold leading-tight md:text-xl">{p.title}</h3>

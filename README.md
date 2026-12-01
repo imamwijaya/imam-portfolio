@@ -22,7 +22,7 @@ A personal portfolio showcasing selected software projects, machine learning res
 
 I'm **Imam Wijayanto**, an Informatics graduate currently pursuing a Master's degree in Informatics at Telkom University. My interests span frontend engineering, data analytics, artificial intelligence, and visual production.
 
-This website brings together **14 projects across three disciplines**:
+This website brings together **15 projects across three disciplines**:
 
 - **Software Development & Data Analytics** — web/mobile interfaces and data visualization.
 - **AI & Machine Learning** — computer vision and financial time-series research.
@@ -59,6 +59,8 @@ Click a project name to open its case page on the live website. Repository links
 | [Multi-Horizon XAU/USD Forecasting](https://imam-portfolio-7qd6.vercel.app/projects/xauusd-forecasting) | Master's thesis research combining Temporal Convolutional Networks and FinBERT-based financial news sentiment; **ongoing research** |
 
 ### Creative Portfolio
+
+[Payung Saat Cerah](https://imam-portfolio-7qd6.vercel.app/projects/payung-saat-cerah) — Finvoice 2026 short film · [YouTube](https://www.youtube.com/watch?v=sxKDrMCvXOw)
 
 [Antara](https://imam-portfolio-7qd6.vercel.app/projects/antara) · [Change](https://imam-portfolio-7qd6.vercel.app/projects/change) · [Beauty and Diversity in Pati](https://imam-portfolio-7qd6.vercel.app/projects/beauty-diversity-pati) · [Reaksi](https://imam-portfolio-7qd6.vercel.app/projects/reaksi) · [Vlog Cegah Tangkal Narkoba](https://imam-portfolio-7qd6.vercel.app/projects/vlog-cegah-narkoba) · [Kanvas Merah](https://imam-portfolio-7qd6.vercel.app/projects/kanvas-merah)
 

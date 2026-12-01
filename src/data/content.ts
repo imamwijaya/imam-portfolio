@@ -14,9 +14,11 @@ export const categories = [
   { key: 'creative', label: 'Creative Portfolio' },
 ] as const;
 export const skills = [
-  { title: 'Software Development', items: ['React', 'Next.js', 'TypeScript', 'Vite', 'Flutter', 'Dart', 'IndexedDB', 'Firebase Authentication', 'Cloud Firestore', 'Vercel'] },
-  { title: 'Data Analytics', items: ['Python', 'Data preprocessing', 'Data analysis', 'Data visualization', 'Time-series analysis'] },
-  { title: 'AI & Machine Learning', items: ['Machine learning', 'Deep learning', 'Computer vision', 'CNN-LSTM', 'TCN', 'FinBERT', 'Model evaluation'] },
+  { title: 'Software Development', items: ['React', 'Next.js', 'JavaScript', 'TypeScript', 'FastAPI', 'Tailwind CSS', 'Vite', 'Flutter', 'Dart', 'PWA', 'IndexedDB', 'Firebase Authentication', 'Cloud Firestore', 'Vercel'] },
+  { title: 'Data Analytics', items: ['Python', 'SQL (basic)', 'Pandas', 'NumPy', 'Microsoft Excel', 'Data cleaning', 'EDA', 'Data visualization', 'Time-series analysis'] },
+  { title: 'AI & Machine Learning', items: ['Machine learning', 'Deep learning', 'Computer vision', 'TensorFlow/Keras', 'Scikit-learn', 'CNN-LSTM', 'TCN', 'FinBERT', 'Model evaluation'] },
   { title: 'Creative Production', items: ['Adobe Premiere Pro', 'Adobe Photoshop', 'Canva'] },
   { title: 'Productivity & Design Tools', items: ['Microsoft Office'] },
 ];
+
+export const cvUrl = '/imam-wijayanto-cv.pdf';

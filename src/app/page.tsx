@@ -5,10 +5,11 @@ import PortfolioCard from '@/components/PortfolioCard';
 import Reveal from '@/components/Reveal';
 import LogoMark from '@/components/LogoMark';
 import AboutSection from '@/components/AboutSection';
+import CareerSection from '@/components/CareerSection';
 import SiteFooter from '@/components/SiteFooter';
 import { projects } from '@/data/projects';
 import { sharedSvgs } from '@/data/shared-svgs';
-import { contact, skills, whatsappDisplay, whatsappUrl } from '@/data/content';
+import { contact, cvUrl, skills, whatsappDisplay, whatsappUrl } from '@/data/content';
 import { ArrowUpRight } from 'lucide-react';
 
 // data-active sits on a wrapper (display: contents) so the CSS ancestor selector can reach the animated SVG.
@@ -17,7 +18,7 @@ const Deco = ({ k, cls, style }: { k: string; cls: string; style: CSSProperties 
     <div aria-hidden className={`dec ${cls}`} style={style} dangerouslySetInnerHTML={{ __html: sharedSvgs[k] }} />
   </div>
 );
-const featured = ['badminton-pose-ai', 'wave-education', 'antara'].map((s) => projects.find((p) => p.slug === s)!);
+const featured = ['marketwatch-id-lite', 'dompet', 'badminton-pose-ai'].map((s) => projects.find((p) => p.slug === s)!);
 const btn = 'inline-flex items-center gap-2 rounded-full border border-secondary/80 px-5 py-2 text-sm font-semibold transition hover:bg-secondary hover:text-primary';
 const extra = [
   contact.email && { label: 'Email', href: `mailto:${contact.email}` },
@@ -44,9 +45,9 @@ export default function Home() {
             <div aria-hidden className="sticker left-[22%] top-[44%] z-10 grid h-14 w-14 place-items-center rounded-2xl border border-white/30 bg-white/10 shadow-xl backdrop-blur-md max-md:hidden md:h-16 md:w-16" style={{ ['--rot' as string]: '-8deg' }}><LogoMark className="h-7 w-9 text-white" /></div>
             <div aria-hidden className="sticker right-[20%] top-[8%] z-10 grid h-14 w-14 place-items-center rounded-2xl border border-white/30 bg-white/10 shadow-xl backdrop-blur-md [animation-delay:-3s] max-md:hidden md:h-16 md:w-16" style={{ ['--rot' as string]: '10deg' }}><span className="font-display text-xl font-bold text-accent">&lt;/&gt;</span></div>
           </div>
-          <div className="enter mx-auto mt-12 flex max-w-[720px] items-end justify-between text-sm" style={{ animationDelay: '.3s' }}>
+          <div className="enter mx-auto mt-12 flex max-w-[720px] flex-wrap items-end justify-between gap-4 text-sm" style={{ animationDelay: '.3s' }}>
             <p className="leading-snug">Selected work<br /><b className="font-bold">{projects.length} Projects</b><br /><b className="font-bold">3 Disciplines</b></p>
-            <a href="#portfolio" className={btn}>Explore Work <ArrowUpRight size={15} /></a>
+            <div className="flex flex-wrap justify-end gap-2"><a href="#portfolio" className={btn}>Explore Work <ArrowUpRight size={15} /></a><a href={cvUrl} download className="inline-flex items-center rounded-full bg-accent px-5 py-2 text-sm font-bold text-primary hover:bg-white">Download CV</a></div>
           </div>
           <div role="group" aria-label="Featured projects" className="no-scrollbar mx-auto mt-10 flex max-w-[780px] snap-x snap-mandatory items-center justify-start gap-3 overflow-x-auto px-2 pb-3 sm:justify-center md:gap-5 md:overflow-visible md:pb-0">
             <PortfolioCard project={featured[0]} priority hideCaption className="aspect-[2/3] w-[min(67vw,240px)] rounded-[22px] sm:w-[29%] md:w-[28%]" />
@@ -58,6 +59,7 @@ export default function Home() {
 
         <PortfolioSection />
         <AboutSection />
+        <CareerSection />
 
         <section id="skills" aria-labelledby="skills-title" className="mx-auto max-w-7xl px-5 py-16 md:px-10">
           <h2 id="skills-title" className="font-head text-3xl font-black uppercase leading-none md:text-5xl">Skills & Expertise</h2>

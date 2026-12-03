@@ -79,6 +79,30 @@ export default async function ProjectPage({ params }: Props) {
             {detail.notes && <p className="mt-7 border-t border-white/15 pt-5 text-sm leading-relaxed text-white/65">{detail.notes}</p>}
           </section>
         )}
+        {p.slug === 'payung-saat-cerah' && (
+          <section aria-labelledby="production-documents-title" className="mt-14 rounded-[28px] border border-secondary/30 p-6 sm:p-9 lg:p-12">
+            <p className="text-xs font-bold uppercase tracking-[.2em] text-accent">Behind the scenes</p>
+            <h2 id="production-documents-title" className="mt-3 font-head text-2xl font-black uppercase sm:text-3xl">Production Documents</h2>
+            <p className="mt-4 max-w-3xl leading-relaxed text-white/85">Dokumentasi praproduksi Payung Saat Cerah untuk FINVOICE 2026, mulai dari penulisan cerita, perencanaan visual, hingga persiapan kebutuhan syuting. Dokumen berikut merupakan salinan baca-saja dari materi kerja asli; estimasi durasi dan checklist adalah rencana produksi.</p>
+            <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+              {[
+                { title: 'Screenplay / Skenario', format: 'PDF · Draf 9', description: 'Naskah film, struktur adegan, aksi dan transisi cerita.', file: 'screenplay.pdf' },
+                { title: 'Storyboard Visual', format: 'PDF · 43 shot + 2 grafis', description: 'Ilustrasi framing dan urutan visual setiap adegan.', file: 'storyboard.pdf' },
+                { title: 'Shot List', format: 'Dokumen web · Tabel', description: 'Rencana kamera, timecode, aksi, audio dan catatan pengambilan gambar.', file: 'shot-list.html' },
+                { title: 'Location Breakdown', format: 'Dokumen web', description: 'Pemetaan adegan dan kebutuhan visual di setiap lokasi.', file: 'location-breakdown.html' },
+                { title: 'Property Checklist', format: 'Dokumen web · Tabel', description: 'Inventaris properti cerita serta catatan kontinuitas.', file: 'property-checklist.html' },
+                { title: 'Equipment Checklist', format: 'Dokumen web · Tabel', description: 'Rencana peralatan kamera, audio, pencahayaan dan kebutuhan produksi.', file: 'equipment-checklist.html' },
+              ].map((doc) => (
+                <a key={doc.file} href={`/projects/payung-saat-cerah/documents/${doc.file}`} target="_blank" rel="noopener noreferrer" className="group flex min-w-0 flex-col rounded-2xl border border-white/20 bg-white/5 p-5 transition hover:border-accent hover:bg-white/10 focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent">
+                  <p className="text-xs font-semibold uppercase tracking-wide text-accent">{doc.format}</p>
+                  <h3 className="mt-3 font-display text-lg font-bold">{doc.title}</h3>
+                  <p className="mt-2 flex-1 text-sm leading-relaxed text-white/75">{doc.description}</p>
+                  <span className="mt-5 inline-flex items-center gap-2 text-sm font-semibold text-accent">Lihat dokumen <ArrowUpRight size={15} aria-hidden="true" /></span>
+                </a>
+              ))}
+            </div>
+          </section>
+        )}
         <nav aria-label="Navigasi proyek" className="mt-14 grid gap-3 border-t border-white/20 pt-7 text-sm sm:grid-cols-2 sm:gap-6">
           <Link href={`/projects/${prev.slug}`} className="group flex min-w-0 items-center gap-3 rounded-xl p-3 transition hover:bg-white/10"><ArrowLeft className="shrink-0 transition group-hover:-translate-x-1" size={18} aria-hidden="true" /><span><span className="block text-xs text-white/60">Sebelumnya</span><span className="font-semibold break-words">{prev.title}</span></span></Link>
           <Link href={`/projects/${next.slug}`} className="group flex min-w-0 items-center justify-end gap-3 rounded-xl p-3 text-right transition hover:bg-white/10"><span><span className="block text-xs text-white/60">Berikutnya</span><span className="font-semibold break-words">{next.title}</span></span><ArrowRight className="shrink-0 transition group-hover:translate-x-1" size={18} aria-hidden="true" /></Link>

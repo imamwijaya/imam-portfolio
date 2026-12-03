@@ -21,11 +21,11 @@ export default function AboutSection() {
                 Teknologi, data, dan cerita visual menjadi tiga cara yang kugunakan untuk menciptakan sesuatu yang bermakna.
               </p>
               <div className="mt-6 max-w-[580px] space-y-4 text-sm leading-relaxed text-primary/85 sm:text-base">
-                <p>Aku lulusan Informatika Telkom University dan saat ini sedang menempuh studi Magister Informatika.</p>
-                <p>Fokusku mencakup frontend development, analitik data, artificial intelligence, dan penelitian machine learning. Di sisi kreatif, aku juga berkarya melalui film, videografi, fotografi, dan produksi konten digital.</p>
+                <p>Aku lulusan S1 Informatika Telkom University dan saat ini sedang menempuh studi Magister Informatika melalui program Fast Track.</p>
+                <p>Aku memiliki pengalaman sebagai Sales Support Intern di PT Telkomsel, dengan fokus pengembangan kompetensi di analisis data, pengembangan perangkat lunak, dan penelitian AI & machine learning. Di sisi kreatif, aku juga berkarya melalui film, videografi, fotografi, dan produksi konten digital.</p>
               </div>
               <div className="mt-7 flex flex-wrap gap-2" aria-label="Bidang utama">
-                {['Frontend Development', 'AI & Machine Learning', 'Visual Storytelling'].map((item) => (
+                {['Data Analytics', 'Software Development', 'AI & Machine Learning', 'Visual Storytelling'].map((item) => (
                   <span key={item} className="rounded-full border border-primary/25 px-3 py-1.5 text-xs font-semibold sm:text-sm">{item}</span>
                 ))}
               </div>

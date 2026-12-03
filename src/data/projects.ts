@@ -2,6 +2,45 @@ import type { Project } from '@/types';
 
 export const projects: Project[] = [
  {
+  "id": 14,
+  "slug": "dompet",
+  "title": "Dompet — Personal Finance",
+  "category": "software",
+  "categoryLabel": "Software Development",
+  "theme": "Local-First Personal Finance",
+  "cardType": 3,
+  "background": "#10367D",
+  "summary": "Aplikasi web pengelolaan keuangan pribadi untuk mencatat transaksi, mengelola beberapa rekening, merencanakan alokasi bulanan, dan melihat laporan. Mendukung penyimpanan lokal serta opsi masuk dengan Google.",
+  "role": "Perancangan produk, desain antarmuka, pengembangan aplikasi, dan pengujian",
+  "technologies": [
+   "React",
+   "TypeScript",
+   "Vite",
+   "IndexedDB",
+   "Firebase Authentication",
+   "Cloud Firestore",
+   "PWA",
+   "Vercel"
+  ],
+  "links": [
+   {
+    "label": "Live Demo",
+    "href": "https://dompet-personal-finance.vercel.app/"
+   },
+   {
+    "label": "GitHub Repository",
+    "href": "https://github.com/imamwijaya/dompet-personal-finance"
+   }
+  ],
+  "artwork": {
+   "src": "/projects/dompet/dashboard-concept.svg",
+   "width": 1440,
+   "height": 960,
+   "alt": "Konsep visual dashboard desktop Dompet dengan tema emerald glass; bukan tangkapan layar produksi."
+  },
+  "decorations": []
+ },
+ {
   "id": 1,
   "slug": "marketwatch-id-lite",
   "title": "MarketWatch-ID Lite",
@@ -10,10 +49,22 @@ export const projects: Project[] = [
   "theme": "Financial Market Intelligence",
   "cardType": 1,
   "background": "#10367D",
-  "summary": "Proyek web pemantauan pasar keuangan dengan tampilan dashboard.",
-  "role": null,
-  "technologies": [],
-  "links": [],
+  "summary": "Dashboard interaktif untuk memantau anomali harga dan volume perdagangan pada data pasar saham sintetis.",
+  "role": "Independent full-stack developer",
+  "technologies": [
+   "Python",
+   "FastAPI",
+   "Next.js",
+   "TypeScript",
+   "Tailwind CSS",
+   "Vercel"
+  ],
+  "links": [
+   {
+    "label": "Live Demo",
+    "href": "https://market-watch-id-lite.vercel.app/"
+   }
+  ],
   "artwork": {
    "src": "/projects/marketwatch-id-lite/artwork.webp",
    "width": 1200,
@@ -78,8 +129,17 @@ export const projects: Project[] = [
   "background": "#EBEBEB",
   "summary": "Aplikasi mobile untuk memantau kualitas udara.",
   "role": "Frontend development",
-  "technologies": ["Flutter", "Dart", "Riverpod"],
-  "links": [{"label":"GitHub Repository","href":"https://github.com/ditorizkyka/Pollusafe-App"}],
+  "technologies": [
+   "Flutter",
+   "Dart",
+   "Riverpod"
+  ],
+  "links": [
+   {
+    "label": "GitHub Repository",
+    "href": "https://github.com/ditorizkyka/Pollusafe-App"
+   }
+  ],
   "artwork": {
    "src": "/projects/pollusafe-app/artwork.webp",
    "width": 1200,
@@ -144,8 +204,16 @@ export const projects: Project[] = [
   "background": "#EBEBEB",
   "summary": "Platform edukasi pemrograman interaktif.",
   "role": "Frontend development",
-  "technologies": ["Flutter Web", "Dart"],
-  "links": [{"label":"GitHub Repository","href":"https://github.com/ditorizkyka/Wave-Education"}],
+  "technologies": [
+   "Flutter Web",
+   "Dart"
+  ],
+  "links": [
+   {
+    "label": "GitHub Repository",
+    "href": "https://github.com/ditorizkyka/Wave-Education"
+   }
+  ],
   "artwork": {
    "src": "/projects/wave-education/artwork.webp",
    "width": 1400,
@@ -211,7 +279,12 @@ export const projects: Project[] = [
   "summary": "Aplikasi pencatat pengeluaran pribadi untuk mobile dan web.",
   "role": "Frontend development, aplikasi mobile dan website",
   "technologies": [],
-  "links": [{"label":"GitHub Repository","href":"https://github.com/imamwijaya/Money-Mate-ABP-Projects"}],
+  "links": [
+   {
+    "label": "GitHub Repository",
+    "href": "https://github.com/imamwijaya/Money-Mate-ABP-Projects"
+   }
+  ],
   "artwork": {
    "src": "/projects/money-mate/artwork.webp",
    "width": 1400,
@@ -274,10 +347,15 @@ export const projects: Project[] = [
   "theme": "Urban Mobility Data Storytelling",
   "cardType": 3,
   "background": "#EBEBEB",
-  "summary": "Visualisasi data mobilitas perkotaan dan bike-sharing di New York City.",
-  "role": null,
+  "summary": "Analisis pola perjalanan weekday dan weekend pada data bike-sharing New York City melalui visualisasi interaktif.",
+  "role": "Data storytelling dan visualisasi — proyek akademik tim",
   "technologies": [],
-  "links": [],
+  "links": [
+   {
+    "label": "Live Demo",
+    "href": "https://webcitibike.vercel.app/"
+   }
+  ],
   "artwork": {
    "src": "/projects/citi-bike-nyc/artwork.webp",
    "width": 2400,
@@ -345,9 +423,16 @@ export const projects: Project[] = [
   "technologies": [
    "Computer vision",
    "CNN-LSTM",
-   "Pose landmarks"
+   "Pose landmarks",
+   "MediaPipe",
+   "TensorFlow / Keras"
   ],
-  "links": [],
+  "links": [
+   {
+    "label": "IEEE Publication / DOI",
+    "href": "https://doi.org/10.1109/ICICyTA68677.2025.11362378"
+   }
+  ],
   "artwork": {
    "src": "/projects/badminton-pose-ai/artwork.webp",
    "width": 1200,
@@ -470,6 +555,41 @@ export const projects: Project[] = [
     "hideOnMobile": true
    }
   ]
+ },
+ {
+  "id": 15,
+  "slug": "payung-saat-cerah",
+  "title": "Payung Saat Cerah",
+  "category": "creative",
+  "categoryLabel": "Creative Portfolio",
+  "theme": "Financial Literacy · Short Film",
+  "cardType": 1,
+  "background": "#10367D",
+  "summary": "Film pendek untuk kompetisi Finvoice 2026 bertema antisipasi terhadap pengeluaran tidak terduga. Kisah Nara menggambarkan pentingnya kebiasaan menabung dan kesiapan menghadapi risiko keuangan melalui metafora payung.",
+  "role": "Pengembangan konsep, penulisan skenario, videografi, dan penyuntingan",
+  "technologies": [
+   "Storytelling",
+   "Cinematography",
+   "Adobe Premiere Pro",
+   "Sound design"
+  ],
+  "links": [
+   {
+    "label": "Watch on YouTube",
+    "href": "https://www.youtube.com/watch?v=sxKDrMCvXOw"
+   },
+   {
+    "label": "Watch on Instagram",
+    "href": "https://www.instagram.com/reel/DgSrYmuzUo-/"
+   }
+  ],
+  "artwork": {
+   "src": "/projects/payung-saat-cerah/title-art.svg",
+   "width": 1200,
+   "height": 1800,
+   "alt": "Ilustrasi judul Payung Saat Cerah dengan payung dan sinar matahari; bukan poster resmi film."
+  },
+  "decorations": []
  },
  {
   "id": 8,
